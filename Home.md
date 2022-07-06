@@ -1,9 +1,14 @@
 # NHCC
 NeosVRHeadlessClientControl
 
+NHCCはWindowsにおけるNeosHeadless Clientをコマンドラインの操作から画面操作に代替するアプリケーションです。
+他にもNHCC独自の機能もあります。
+このアプリケーションによってWindows環境におけるHeadlessClient運用が快適になれば幸いです。
+
 #紹介記事
 https://note.com/imotchi0112/n/n6f011171e77d
 
+# 起動
 
 ### 3.起動すると以下のような画面が表示されます。
 ![NHCC起動後](https://assets.st-note.com/img/1640440451265-NxrxErJxg5.png?width=800 "NHCC起動後")
